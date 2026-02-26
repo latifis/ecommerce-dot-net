@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcommerceAPI", "EcommerceAPI\EcommerceAPI.csproj", "{0FFEDCA2-FFFD-41AA-AAA0-A2846B0E90B5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcommerceBAL", "EcommerceBAL\EcommerceBAL.csproj", "{53D42A46-55B4-48BC-AA3D-C1BDCA2834FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EcommerceDAL", "EcommerceDAL\EcommerceDAL.csproj", "{7AF79290-AD47-45CC-9BBC-19DD45B161E4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0FFEDCA2-FFFD-41AA-AAA0-A2846B0E90B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0FFEDCA2-FFFD-41AA-AAA0-A2846B0E90B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0FFEDCA2-FFFD-41AA-AAA0-A2846B0E90B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0FFEDCA2-FFFD-41AA-AAA0-A2846B0E90B5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{53D42A46-55B4-48BC-AA3D-C1BDCA2834FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{53D42A46-55B4-48BC-AA3D-C1BDCA2834FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{53D42A46-55B4-48BC-AA3D-C1BDCA2834FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{53D42A46-55B4-48BC-AA3D-C1BDCA2834FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7AF79290-AD47-45CC-9BBC-19DD45B161E4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7AF79290-AD47-45CC-9BBC-19DD45B161E4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7AF79290-AD47-45CC-9BBC-19DD45B161E4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7AF79290-AD47-45CC-9BBC-19DD45B161E4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0D494E5F-E7C2-44B1-B69B-607318754918}
+	EndGlobalSection
+EndGlobal
